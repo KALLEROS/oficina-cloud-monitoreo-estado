@@ -1,0 +1,19 @@
+{
+  "actualizado": "2026-12-04T15:24:16",
+  "agentes": [
+    {
+      "id": "ses-f4a3f4ea",
+      "area": "calleros",
+      "actividad": "Esperando instrucciones",
+      "estado": "esperando",
+      "modo": "normal",
+      "modelo": "opus",
+      "dispositivo": "laptop-windows",
+      "origen": "laptop",
+      "actualizado": "2026-12-04T15:24:16",
+      "casa": "calleros",
+      "nombre": "Sesión f4a3"
+    }
+  ],
+  "archivos_recientes": []
+}
