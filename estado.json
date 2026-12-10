@@ -1,0 +1,19 @@
+{
+  "actualizado": "2026-12-10T16:19:53",
+  "agentes": [
+    {
+      "id": "ses-c365318b",
+      "area": "calleros",
+      "actividad": "Esperando instrucciones",
+      "estado": "esperando",
+      "modo": "normal",
+      "modelo": "opus",
+      "dispositivo": "laptop-windows",
+      "origen": "laptop",
+      "actualizado": "2026-12-10T16:19:53",
+      "casa": "calleros",
+      "nombre": "Sesión c365"
+    }
+  ],
+  "archivos_recientes": []
+}
